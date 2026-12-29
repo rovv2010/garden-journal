@@ -1,0 +1,4 @@
+.DS_Store
+# Backups hold your private notes, so keep them out of the repository
+garden-journal-*.json
+*backup*.json

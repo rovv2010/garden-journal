@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garden journal</title>
+<meta name="description" content="A planner-style personal dashboard with a calendar, priorities, a time-stamped log and a focus timer that grows plants.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Herr+Von+Muellerhoff&family=Jost:wght@400;500&family=La+Belle+Aurore&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="binder">
+<main>
+<p id="stat" role="status">Opening your journal…</p>
+<div id="today">
+ <div class="spread">
+  <div class="page">
+    <section id="cal"></section>
+    <section id="tops"></section>
+  </div>
+  <div class="page">
+    <section class="gdn" aria-label="Focus garden">
+      <div class="l"><h1>In the garden</h1>
+        <div id="setup" class="l"><p class="soft">Pick a task and a seed. It grows while you focus.</p>
+        <select id="f-what" aria-label="What to focus on"></select>
+        <div class="two"><select id="f-min" aria-label="Focus length"><option value="15">15 min</option><option value="25" selected>25 min</option><option value="45">45 min</option><option value="60">60 min</option></select>
+        <select id="f-seed" aria-label="Seed to plant"></select></div>
+        <button class="b" data-a="plant">Plant and focus</button></div>
+        <div id="run" class="l" hidden><div id="clock"></div><p id="r-what"></p><div class="two"><button class="b" data-a="pause" id="r-pause">Pause</button><button class="b o" data-a="stop" style="padding-inline:6px">Stop early</button></div></div>
+      </div>
+      <div id="scene"></div>
+    </section>
+    <section><div class="hd" id="loghd"></div>
+      <form id="jf" style="margin-top:12px"><textarea id="j-text" rows="2" aria-label="Journal note" placeholder="Just finished, feeling, next up"></textarea>
+      <div class="ctl" style="justify-content:space-between"><span class="soft">Time is added when you save</span><button class="b s">Add to log</button></div></form>
+      <ul class="log" id="log"></ul></section>
+    <section id="gym"></section>
+    <section id="eye"></section>
+  </div>
+  <div class="rings" aria-hidden="true"><i style="top:7%"></i><i style="top:11%"></i><i style="top:15%"></i><i style="top:calc(50% - 40px)"></i><i style="top:50%"></i><i style="top:calc(50% + 40px)"></i><i style="top:85%"></i><i style="top:89%"></i><i style="top:93%"></i></div>
+ </div>
+ <section class="foot" id="feature"></section>
+</div>
+<div class="one" id="other" hidden></div>
+</main>
+<nav id="nav" aria-label="Planner tabs"></nav>
+</div>
+<div id="toast" role="status" hidden></div>
+<script src="starter.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
